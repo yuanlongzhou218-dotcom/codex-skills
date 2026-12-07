@@ -1,0 +1,3 @@
+interface:
+  display_name: "科研机制图 SVG 重建"
+  short_description: "按部件重建细胞机制图，验收矢量边缘、交界和可编辑性"
